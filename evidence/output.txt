@@ -1,0 +1,88 @@
+=================================
+       CARD-RUN GAME START
+=================================
+Starting money: $50
+
+========== Round 1 of 4 ==========
+Playing hand...
+No modifiers applied.
+Base score: 100
+Modified score: 100
+Active modifiers: 0
+Round reward: $40
+Current money: $90
+
+---------- Shop ----------
+Money: $90
+1. Flat Bonus Modifier (+50 score) - $30
+2. Double Score Modifier - $60
+3. Square Score Modifier - $100
+0. Leave shop
+Choose an option: 1
+Purchased Flat Bonus Modifier.
+
+========== Round 2 of 4 ==========
+Playing hand...
+Applying Flat Bonus Modifier: 200 -> 250
+Base score: 200
+Modified score: 250
+Active modifiers: 1
+Round reward: $40
+Current money: $100
+
+---------- Shop ----------
+Money: $100
+1. Flat Bonus Modifier (+50 score) - $30
+2. Double Score Modifier - $60
+3. Square Score Modifier - $100
+0. Leave shop
+Choose an option: 2
+Purchased Double Score Modifier.
+
+========== Round 3 of 4 ==========
+Playing hand...
+Applying Flat Bonus Modifier: 300 -> 350
+Applying Double Score Modifier: 350 -> 700
+Base score: 300
+Modified score: 700
+Active modifiers: 2
+Round reward: $40
+Current money: $80
+
+---------- Shop ----------
+Money: $80
+1. Flat Bonus Modifier (+50 score) - $30
+2. Double Score Modifier - $60
+3. Square Score Modifier - $100
+0. Leave shop
+Choose an option: 3
+Not enough money.
+
+========== Round 4 of 4 ==========
+Playing hand...
+Applying Flat Bonus Modifier: 400 -> 450
+Applying Double Score Modifier: 450 -> 900
+Base score: 400
+Modified score: 900
+Active modifiers: 2
+Round reward: $40
+Current money: $120
+
+---------- Shop ----------
+Money: $120
+1. Flat Bonus Modifier (+50 score) - $30
+2. Double Score Modifier - $60
+3. Square Score Modifier - $100
+0. Leave shop
+Choose an option: 0
+You left the shop without buying anything.
+
+=================================
+        CARD-RUN GAME END
+=================================
+Remaining money: $120
+Modifiers owned: 2
+
+D:\Kuliah\Semester4\Despat\BalatroLite\src\out\build\x64-Debug\BalatroLite.exe (process 1140) exited with code 0 (0x0).
+To automatically close the console when debugging stops, enable Tools->Options->Debugging->Automatically close the console when debugging stops.
+Press any key to close this window . . .
