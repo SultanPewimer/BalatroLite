@@ -5,6 +5,7 @@
 
 #include "modifiers/DoubleScoreModifier.h"
 #include "modifiers/FlatBonusModifier.h"
+#include "modifiers/SquareScoreModifier.h"
 
 std::unique_ptr<IModifier> ModifierFactory::createModifier(
     ModifierType type
@@ -17,6 +18,9 @@ std::unique_ptr<IModifier> ModifierFactory::createModifier(
 
     case ModifierType::DoubleScore:
         return std::make_unique<DoubleScoreModifier>();
+
+    case ModifierType::SquareScore:
+        return std::make_unique<SquareScoreModifier>();
 
     default:
         throw std::invalid_argument("Unknown modifier type");

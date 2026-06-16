@@ -28,4 +28,7 @@ add_executable(BalatroLite
 
     modifiers/DoubleScoreModifier.cpp
     modifiers/DoubleScoreModifier.h
+
+    modifiers/SquareScoreModifier.cpp
+    modifiers/SquareScoreModifier.h
 )

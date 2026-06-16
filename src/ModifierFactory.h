@@ -7,7 +7,8 @@
 enum class ModifierType
 {
     FlatBonus,
-    DoubleScore
+    DoubleScore,
+    SquareScore
 };
 
 class ModifierFactory

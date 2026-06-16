@@ -12,13 +12,20 @@ void ShopSystem::visit(
 {
     constexpr int flatBonusPrice = 30;
     constexpr int doubleScorePrice = 60;
+    constexpr int squareScorePrice = 100;
 
     std::cout << "\n---------- Shop ----------\n";
     std::cout << "Money: $" << money << '\n';
+
     std::cout << "1. Flat Bonus Modifier (+50 score) - $"
         << flatBonusPrice << '\n';
+
     std::cout << "2. Double Score Modifier - $"
         << doubleScorePrice << '\n';
+
+    std::cout << "3. Square Score Modifier - $"
+        << squareScorePrice << '\n';
+
     std::cout << "0. Leave shop\n";
 
     const int choice = readChoice();
@@ -59,6 +66,24 @@ void ShopSystem::visit(
         );
 
         std::cout << "Purchased Double Score Modifier.\n";
+        break;
+
+    case 3:
+        if (money < squareScorePrice)
+        {
+            std::cout << "Not enough money.\n";
+            return;
+        }
+
+        money -= squareScorePrice;
+
+        modifiers.push_back(
+            ModifierFactory::createModifier(
+                ModifierType::SquareScore
+            )
+        );
+
+        std::cout << "Purchased Square Score Modifier.\n";
         break;
 
     case 0:
