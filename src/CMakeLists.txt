@@ -8,8 +8,21 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(BalatroLite
     main.cpp
+
     RunSession.cpp
     RunSession.h
+
     ScoringSystem.cpp
     ScoringSystem.h
+
+    ModifierFactory.cpp
+    ModifierFactory.h
+
+    modifiers/IModifier.h
+
+    modifiers/FlatBonusModifier.cpp
+    modifiers/FlatBonusModifier.h
+
+    modifiers/DoubleScoreModifier.cpp
+    modifiers/DoubleScoreModifier.h
 )

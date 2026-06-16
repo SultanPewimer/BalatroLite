@@ -1,6 +1,9 @@
 #include "RunSession.h"
 
 #include <iostream>
+#include <memory>
+
+#include "ModifierFactory.h"
 
 RunSession::RunSession(int totalRounds)
     : currentRound(0), totalRounds(totalRounds)
@@ -9,6 +12,8 @@ RunSession::RunSession(int totalRounds)
     {
         this->totalRounds = 3;
     }
+
+    setupModifiers();
 }
 
 void RunSession::start()
@@ -23,6 +28,21 @@ void RunSession::start()
     displayRunEnd();
 }
 
+void RunSession::setupModifiers()
+{
+    modifiers.push_back(
+        ModifierFactory::createModifier(
+            ModifierType::FlatBonus
+        )
+    );
+
+    modifiers.push_back(
+        ModifierFactory::createModifier(
+            ModifierType::DoubleScore
+        )
+    );
+}
+
 void RunSession::playRound()
 {
     std::cout << "\n========== Round "
@@ -34,10 +54,12 @@ void RunSession::playRound()
     std::cout << "Playing hand...\n";
 
     const int baseScore = generateBaseScore();
-    const int finalScore = scoringSystem.calculateScore(baseScore);
+
+    const int finalScore =
+        scoringSystem.calculateScore(baseScore, modifiers);
 
     std::cout << "Base score: " << baseScore << '\n';
-    std::cout << "Final score: " << finalScore << '\n';
+    std::cout << "Modified score: " << finalScore << '\n';
 
     std::cout << "Shop system will be added in a later commit.\n";
 }

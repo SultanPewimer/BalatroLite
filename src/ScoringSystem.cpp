@@ -1,11 +1,24 @@
 #include "ScoringSystem.h"
 
-int ScoringSystem::calculateScore(int baseScore) const
+int ScoringSystem::calculateScore(
+    int baseScore,
+    const std::vector<std::unique_ptr<IModifier>>& modifiers
+) const
 {
-    if (baseScore < 0)
+    int score = baseScore;
+
+    if (score < 0)
     {
-        return 0;
+        score = 0;
     }
 
-    return baseScore;
+    for (const auto& modifier : modifiers)
+    {
+        if (modifier)
+        {
+            score = modifier->apply(score);
+        }
+    }
+
+    return score;
 }

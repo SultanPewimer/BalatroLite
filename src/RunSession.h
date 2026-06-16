@@ -1,6 +1,10 @@
 #pragma once
 
+#include <memory>
+#include <vector>
+
 #include "ScoringSystem.h"
+#include "modifiers/IModifier.h"
 
 class RunSession
 {
@@ -12,8 +16,11 @@ public:
 private:
     int currentRound;
     int totalRounds;
-    ScoringSystem scoringSystem;
 
+    ScoringSystem scoringSystem;
+    std::vector<std::unique_ptr<IModifier>> modifiers;
+
+    void setupModifiers();
     void playRound();
     int generateBaseScore() const;
     void displayRunStart() const;
