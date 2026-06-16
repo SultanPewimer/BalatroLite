@@ -15,6 +15,9 @@ add_executable(BalatroLite
     ScoringSystem.cpp
     ScoringSystem.h
 
+    ShopSystem.cpp
+    ShopSystem.h
+
     ModifierFactory.cpp
     ModifierFactory.h
 
