@@ -32,8 +32,19 @@ void RunSession::playRound()
         << " ==========\n";
 
     std::cout << "Playing hand...\n";
-    std::cout << "Score calculation will be added in a later commit.\n";
+
+    const int baseScore = generateBaseScore();
+    const int finalScore = scoringSystem.calculateScore(baseScore);
+
+    std::cout << "Base score: " << baseScore << '\n';
+    std::cout << "Final score: " << finalScore << '\n';
+
     std::cout << "Shop system will be added in a later commit.\n";
+}
+
+int RunSession::generateBaseScore() const
+{
+    return currentRound * 100;
 }
 
 void RunSession::displayRunStart() const
@@ -48,4 +59,4 @@ void RunSession::displayRunEnd() const
     std::cout << "\n=================================\n";
     std::cout << "        CARD-RUN GAME END        \n";
     std::cout << "=================================\n";
-}   
+}

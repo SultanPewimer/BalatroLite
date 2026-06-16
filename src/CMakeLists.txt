@@ -10,4 +10,6 @@ add_executable(BalatroLite
     main.cpp
     RunSession.cpp
     RunSession.h
+    ScoringSystem.cpp
+    ScoringSystem.h
 )

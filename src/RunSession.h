@@ -1,5 +1,7 @@
 #pragma once
 
+#include "ScoringSystem.h"
+
 class RunSession
 {
 public:
@@ -10,8 +12,10 @@ public:
 private:
     int currentRound;
     int totalRounds;
+    ScoringSystem scoringSystem;
 
     void playRound();
+    int generateBaseScore() const;
     void displayRunStart() const;
     void displayRunEnd() const;
 };
